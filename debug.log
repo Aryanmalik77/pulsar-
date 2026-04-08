@@ -1,0 +1,82 @@
+C:\Users\HP\Pulsar\pulsar_swarm\ui_interaction\utils\gemini_client.py:3: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+============================================================
+PULSAR SYSTEM - VISUAL DOWNLOAD MISSION
+============================================================
+Starting Mission: Perform a VISUAL download of the Instagram reel: https://www.instagram.com/aryan_malik_077/reel/DTF_Zx7kuENcw3_BpPWwURtJzHXEf12llUPysc0/?hl=en. First, open the browser and go to Instagram. Login using username 'aryan_malik_077' and password 'Ar@151203'. Dismiss any popups or 'Save Info' prompts. Once logged in, navigate to the reel and use the visual interaction to initiate a download. I want to see your HUD active and displaying your intent and progress on screen.
+
+[UIInteractionAgent] Swarm Mission: Perform a VISUAL download of the Instagram reel: https://www.instagram.com/aryan_malik_077/reel/DTF_Zx7kuENcw3_BpPWwURtJzHXEf12llUPysc0/?hl=en. First, open the browser and go to Instagram. Login using username 'aryan_malik_077' and password 'Ar@151203'. Dismiss any popups or 'Save Info' prompts. Once logged in, navigate to the reel and use the visual interaction to initiate a download. I want to see your HUD active and displaying your intent and progress on screen.
+[UIInteractionAgent] Gate: PER_STEP
+[UIInteractionAgent] Triggering VISUAL AGENTIC LOOP for autonomous autonomy...
+[UIInteractionAgent] Initializing UI Automation Engine...
+[ScreenGeometry] DPI: Per-Monitor V1
+[ScreenGeometry] Logical: 1366×768, Physical: 1366×768, Scale: 1.00x, DPI: 96
+[UIAgent] Screen Geometry: (1366, 768) logical, (1366, 768) physical, scale=1.00x
+[CursorMonitor] Initialized with 14 system cursor mappings
+[UIAgent] CursorMonitor initialized
+[UIAgent] CursorSnipVerifier init failed: 'UIAgent' object has no attribute 'workspace_path'
+[UIAgent] Initializing agent modules...
+[UIAgent] Mouse initialized
+[UIAgent] Keyboard initialized
+[UIAgent] UI Memory Agent initialized
+[UIAgent] Screen observer initialized
+[UIAgent] Window observer initialized
+[UIAgent] BrowserTool wrapper initialized
+[EdgePerceptionEngine] Initialized with 3 sensitivity levels.
+[CVPipeline] Initialized with ORB, MSER, multi-scale, embedding support + CVLogger + EdgeEngine
+[UIAgent] CVPipeline initialized
+[UIAgent] Vision analyzer initialized (CV pipeline: attached )
+[UIAgent] StaticDynamicClassifier initialized
+[UIAgent] ElementBoundaryLearner initialized
+[OSAwareness] Initialized
+[UIAgent] OSAwareness initialized
+[UIAgent] AppCharacterizer initialized
+[ExperientialMemory] Load failed: string indices must be integers, not 'str'
+[ExperientialMemory] Loaded: 32 episodes, 0 hypotheses, 0 processes, 0 nuances
+[ExperientialMemory] Hierarchy: 0 app classes, 0 app instances, 0 sites
+[UIAgent] ExperientialMemory initialized
+[UIAgent] SituationalAwareness initialized
+[EdgePerceptionEngine] Initialized with 3 sensitivity levels.
+[EdgeCorrelator] Initialized.
+[ActionOutcomeTracker] Loaded 50 step records, 32 objectives
+[PresumptionEngine] Loaded 12 presumptions
+[PostponedJudgement] Initialized
+[UIAgent] Advanced Learning modules initialized
+[UIAgent] DecisionManager initialized
+[UIAgent] Planning and Management modules initialized
+[UIAgent] No static gui_map JSON found to bootstrap.
+[UIAgent] AutomationArtifactRegistry initialized
+[UIAgent] WindowStateValidator initialized
+[UIAgent] SwarmScriptManager initialized
+[UIAgent] HITLContextualizer and SwarmInterface initialized
+[EdgePerceptionEngine] Initialized with 3 sensitivity levels.
+[UIAgent] EdgePerceptionEngine initialized
+[UIAgent] Bootstrap complete
+Traceback (most recent call last):
+  File "C:\Users\HP\Pulsar\pulsar_swarm\agents\ui_interaction_agent.py", line 102, in run_isolated
+    res = loop.run_until_complete(task)
+  File "C:\Python314\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\HP\Pulsar\pulsar_swarm\ui_interaction\core\ui_agent.py", line 562, in run_agentic
+    if getattr(config, 'LIVE_API_ENABLED', False):
+               ^^^^^^
+NameError: name 'config' is not defined
+[UIAgent] ===========================================
+[UIAgent]   AGENTIC MODE: Open Chrome, go to Instagram.com, and perform a full login. Handle any cookies or captchas that appear. Mission: Perform a VISUAL download of the Instagram reel: https://www.instagram.com/aryan_malik_077/reel/DTF_Zx7kuENcw3_BpPWwURtJzHXEf12llUPysc0/?hl=en. First, open the browser and go to Instagram. Login using username 'aryan_malik_077' and password 'Ar@151203'. Dismiss any popups or 'Save Info' prompts. Once logged in, navigate to the reel and use the visual interaction to initiate a download. I want to see your HUD active and displaying your intent and progress on screen.
+[UIAgent] ===========================================
+[UIAgent] HUD initialized. Mission: Open Chrome, go to Instagram.com, and perform a full login. Handle any cookies or captchas that appear. Mission: Perform a VISUAL download of the Instagram reel: https://www.instagram.com/aryan_malik_077/reel/DTF_Zx7kuENcw3_BpPWwURtJzHXEf12llUPysc0/?hl=en. First, open the browser and go to Instagram. Login using username 'aryan_malik_077' and password 'Ar@151203'. Dismiss any popups or 'Save Info' prompts. Once logged in, navigate to the reel and use the visual interaction to initiate a download. I want to see your HUD active and displaying your intent and progress on screen.
+[UIAgent] Performing cleanup (stopping HUD and stream)...
+
+============================================================
+MISSION RESULT: error
+MESSAGE: Visual Loop failed: name 'config' is not defined
+VERDICT: N/A
+============================================================

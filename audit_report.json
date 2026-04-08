@@ -1,0 +1,26 @@
+[
+  {
+    "file": "C:\\Users\\HP\\Pulsar\\coding_agent\\integrated_core\\nanobot\\agent\\ui\\planning\\agentic_planner.py",
+    "line": 105,
+    "type": "EMAIL",
+    "match": "user@gmail.com"
+  },
+  {
+    "file": "C:\\Users\\HP\\Pulsar\\coding_agent\\ui_agent\\planning\\agentic_planner.py",
+    "line": 106,
+    "type": "EMAIL",
+    "match": "user@gmail.com"
+  },
+  {
+    "file": "C:\\Users\\HP\\Pulsar\\coding_agent\\ui_agent\\planning\\agentic_planner.py",
+    "line": 177,
+    "type": "EMAIL",
+    "match": "test@gmail.com"
+  },
+  {
+    "file": "C:\\Users\\HP\\Pulsar\\coding_agent\\ui_agent\\planning\\experiential_memory.py",
+    "line": 157,
+    "type": "EMAIL",
+    "match": "test@gmail.com"
+  }
+]

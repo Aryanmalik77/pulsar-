@@ -1,0 +1,52 @@
+{
+    "software_directory": {
+        "Introspection Governor": {
+            "name": "Introspection Governor",
+            "domain": "Meta-Control",
+            "purpose": "Systemic",
+            "complexity_level": "High",
+            "compute_resources": "TBD",
+            "cost_estimation": "TBD",
+            "popularity_benchmark": 0.0
+        },
+        "UI Agent": {
+            "name": "UI Agent",
+            "domain": "CV and Native Execution",
+            "purpose": "OS Hardware",
+            "complexity_level": "Medium",
+            "compute_resources": "TBD",
+            "cost_estimation": "TBD",
+            "popularity_benchmark": 0.0
+        }
+    },
+    "mathematical_library": [
+        {
+            "concept": "Maximal Marginal Relevance",
+            "application": "Vector Space Diversification",
+            "confidence_level": 100
+        },
+        {
+            "concept": "Asymptotic Big-O",
+            "application": "Algorithmic Bound Analysis",
+            "confidence_level": 100
+        },
+        {
+            "concept": "Lattice Cryptography",
+            "application": "Post-Quantum Security",
+            "confidence_level": 100
+        }
+    ],
+    "quirks_log": [],
+    "nuances": [
+        {
+            "description": "User prefers 'Vibrant Blue' themes over 'Plain Gray'.",
+            "source": "user",
+            "severity": "info",
+            "timestamp": "2026-03-23T15:51:25.972142"
+        }
+    ],
+    "architectural_debt": [
+        "Synchronous execution in agent.py blocks concurrency."
+    ],
+    "roadmap": []
+}

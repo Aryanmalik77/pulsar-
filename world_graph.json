@@ -1,0 +1,801 @@
+{
+    "nodes": {
+        "17444554-add9-4a6e-b662-21c7762186ae": {
+            "type": "DOMAIN",
+            "value": "Coding",
+            "properties": {}
+        },
+        "0e9e90c9-0352-46f8-94bc-fa0430f2848b": {
+            "type": "TASK",
+            "value": "open the telegram from the web and then send the message hi to dikshant present  in the chat list using the ui agen",
+            "properties": {}
+        },
+        "10a3e963-29d2-45cd-9228-b52afc170495": {
+            "type": "STRATEGY",
+            "value": "Standard Task Execution",
+            "properties": {}
+        },
+        "3e5ef9a4-1e32-479e-b034-4d1a99ed2ed3": {
+            "type": "OUTCOME",
+            "value": "SUCCESS",
+            "properties": {}
+        },
+        "8de77b30-8284-41f5-bb64-7d3a543996e8": {
+            "type": "OUTCOME",
+            "value": "FAILURE",
+            "properties": {}
+        },
+        "09ee57e6-ab7f-4121-ac2c-e407ee9715de": {
+            "type": "TASK",
+            "value": "open the telegram from the web and then send the message hi to dikshant present in the chat list using the ui agen",
+            "properties": {}
+        },
+        "f6ef1abd-9d10-41d2-9343-3e59aed8dcdf": {
+            "type": "TASK",
+            "value": "ui agent is not stating",
+            "properties": {}
+        },
+        "c1d50f9d-dba5-401b-ab71-94e4cf8b386b": {
+            "type": "TASK",
+            "value": "ui agent code is tested individualy by me , it works fine",
+            "properties": {}
+        },
+        "630a5e08-6b99-48fd-821f-5350d63f6fce": {
+            "type": "TASK",
+            "value": "don\"t argue with me on neccesity of ui agent , i know it is neccessary for some tasks , you just proceed with learning to use it properly",
+            "properties": {}
+        },
+        "38516cc4-8af6-4249-b84f-51597013e325": {
+            "type": "TASK",
+            "value": "start with it then",
+            "properties": {}
+        },
+        "c0e1c90a-4bd4-499e-9c31-69e5b44f037b": {
+            "type": "TASK",
+            "value": "retery",
+            "properties": {}
+        },
+        "d96b28e5-fe1b-4bc1-b8aa-48ee0109f8cd": {
+            "type": "TASK",
+            "value": "now proceed with implimentation",
+            "properties": {}
+        },
+        "9048dc8e-866b-4328-88c3-129e65d91922": {
+            "type": "TASK",
+            "value": "now using ui agent open the telegram from the web and then send the message hi to dikshant present  in the chat list also but ui agent is work hud is showing but live stream is offline",
+            "properties": {}
+        },
+        "635c09b8-8463-4c11-b1f9-8276660ad40d": {
+            "type": "TASK",
+            "value": "now use ui agent to do the task",
+            "properties": {}
+        },
+        "3fbcb9fb-34bb-4042-9c97-8d8429c49bcb": {
+            "type": "TASK",
+            "value": "see the hud is still active live stream is still offline also cmd window is openned about telegram web tab in browser",
+            "properties": {}
+        },
+        "0c4085a9-52a2-43a7-8fe2-c201ba5753d5": {
+            "type": "TASK",
+            "value": "still hud is same and live stream is offline",
+            "properties": {}
+        },
+        "fb1914fc-f9bc-48f5-80f5-5f4c16ffba29": {
+            "type": "TASK",
+            "value": "ok then still hud is same and live stream is offline",
+            "properties": {}
+        },
+        "cef18105-c069-4dbf-987d-546df7ca7219": {
+            "type": "TASK",
+            "value": "retry and solve the error",
+            "properties": {}
+        },
+        "5e4ffe96-887a-4869-83dd-9b17f64ee9aa": {
+            "type": "TASK",
+            "value": "but solve the error why livestream is offline",
+            "properties": {}
+        },
+        "7812692d-5d16-4864-91d4-1c5da0c3955b": {
+            "type": "TASK",
+            "value": "What are the commands to start a",
+            "properties": {}
+        },
+        "a710c15a-b9f7-439d-8f6b-325fc77b86d2": {
+            "type": "TASK",
+            "value": "see the task is not reached to swarm delegate and livstream is offline",
+            "properties": {}
+        },
+        "e0dddb55-b70e-4e38-896c-8c0c38ae4e1b": {
+            "type": "TASK",
+            "value": "Turn on the livestream online",
+            "properties": {}
+        },
+        "9257f9ae-6c1b-4bc3-a5de-926f2ffdbb99": {
+            "type": "TASK",
+            "value": "Restart the hud if the stream is offline as hud is still working as but livestream is offline",
+            "properties": {}
+        },
+        "14cc3b48-936c-4c37-b9e1-14071bd934e0": {
+            "type": "TASK",
+            "value": "Nice great now everything is fixed now Restart the hud if the stream is offline as hud is still working as but livestream is offline",
+            "properties": {}
+        },
+        "5e187e36-eafc-4389-8eb2-54acf8106a2a": {
+            "type": "TASK",
+            "value": "why hud is not visible",
+            "properties": {}
+        },
+        "5ed14e30-d8f5-4860-82d6-e08cec9e46ea": {
+            "type": "TASK",
+            "value": "github.com",
+            "properties": {}
+        },
+        "9b0a853d-2ec6-44db-8078-ad8f35a75f26": {
+            "type": "TASK",
+            "value": "now use ui agent open github in web and sign with google account and after signing the google account search for the light panda repo and then clone it",
+            "properties": {}
+        },
+        "37ba319d-3221-4e07-9992-ecfd82ed49f1": {
+            "type": "TASK",
+            "value": "are you aware of the task id and newly added features",
+            "properties": {}
+        },
+        "989f64de-2255-4bb9-8804-21c6f2250c06": {
+            "type": "TASK",
+            "value": "are you aware of the task id and newly added features that are added just now in your code base please findout the features if u dont know about the recent addition in your own code base also established those in the identity  dont randomly interpret own your own just refer to what we have added",
+            "properties": {}
+        },
+        "d8b63d35-c142-4778-b185-84e70ad9188c": {
+            "type": "TASK",
+            "value": "tell me about the newly identified feature mainly the task id and path id",
+            "properties": {}
+        },
+        "c9c6876e-f48f-4104-8a5e-75dffd074db6": {
+            "type": "TASK",
+            "value": "are you aware of the task id and newly added features mainly task id and path id",
+            "properties": {}
+        },
+        "4e4c52c7-0eaa-4ecb-b265-6006b44593ba": {
+            "type": "TASK",
+            "value": "explain them to me",
+            "properties": {}
+        },
+        "dfce4440-a7dc-4b87-9cbb-8f866ff1d46d": {
+            "type": "TASK",
+            "value": "explain more about task id",
+            "properties": {}
+        },
+        "ab2a32d8-9f0a-4fe7-b450-ae9c9688a2dd": {
+            "type": "TASK",
+            "value": "so that action that ui agent or oter subagents of swarm but mainly ui agent must be recorded, listed  according to their final objective or goal and deep labled , classified , categories using task id , task id has accomodation for process constants , variables , itterables , branches , accomodation of learning of new constants , vraiables , itterables , branches and is a type of experential learing and capablity to use it\nalso  it must be able to create discrement and differentiation between the similar task with minor neuences , qurks , and it must do so with justification and it can be done with self realization or with human in the loop when user points outs some critical difference , error interpretion etc etc\nalso it is good to maintain count of tentive number of unit actions / processes / tasksto be performed to complete a certain objective it shouldn't be exact but just an order of magnitude estimate\nalso task id also get created at time of introspecting learning or planning some tasks , some task id created during planning if they prove not be useful even some part then they can modified or discarded\nalso store the notes of errors , mistakes , during the experimentation or implimentation or itterations or leaening  as error id attributed to the task id so that in future while doing the same task or similar task as the task id it can refere to errors and prevent the wrong path also it must make notes of how t find out the right path after doing the errors nad recovering from them create a subagent to make all this very concise and compact this must be stored as right paths , ids path ids(that  can be multiple  right path ids also ,)\nabove are the prompts i give another code editor(google antigravity ) to add about the feature regarding task id etc and it added in to your codebase",
+            "properties": {}
+        },
+        "e28c8002-82b4-46a7-ab35-213b580afebc": {
+            "type": "TASK",
+            "value": "reddit.com",
+            "properties": {}
+        },
+        "c22b6e92-001c-4226-bca0-233a6c76c9a9": {
+            "type": "TASK",
+            "value": "by using ui agent open the reddit and login  with username :\nSea-Rate-8973 and password is Ar@151203",
+            "properties": {}
+        },
+        "d592cc3a-33e9-4054-acc3-ff55f91e3d30": {
+            "type": "TASK",
+            "value": "what about ui agent use that also",
+            "properties": {}
+        },
+        "572e8422-7083-46a9-b74f-89a9409f5099": {
+            "type": "TASK",
+            "value": "whenever livestream is on hud should be visible",
+            "properties": {}
+        },
+        "fdf835b6-fc55-4234-a8f3-f61b732c5e36": {
+            "type": "TASK",
+            "value": "now using ui agent open instagram and sigin with google account",
+            "properties": {}
+        },
+        "b7338dc1-1377-449c-bdb4-2cc374f0380c": {
+            "type": "TASK",
+            "value": "use ui agent for this task",
+            "properties": {}
+        },
+        "a2e228bf-deca-40f2-8b31-cfa8beff01a3": {
+            "type": "TASK",
+            "value": "now using ui agent open rumi.social and then signing with google account also show hud",
+            "properties": {}
+        },
+        "390c3462-3ce2-4c60-aa35-68fa21bb37e4": {
+            "type": "TASK",
+            "value": "rumi.social",
+            "properties": {}
+        },
+        "5165fc11-1710-43fa-9230-b1b9145e0317": {
+            "type": "TASK",
+            "value": "by using  ui agent create excel sheet containg the report of the daily oil prices now  a days",
+            "properties": {}
+        },
+        "100d9319-48f7-40e7-be17-64a12172fef4": {
+            "type": "TASK",
+            "value": "no use ui agent only",
+            "properties": {}
+        },
+        "70843f86-a3c5-47ff-b5ce-788d5b5be3a0": {
+            "type": "TASK",
+            "value": "Hi, any updates on the Excel report for oil pricing data?",
+            "properties": {}
+        },
+        "b9d4764d-9299-405f-a45e-a16435cef0fb": {
+            "type": "TASK",
+            "value": "Can you please provide the specific error message for the oil pricing report?",
+            "properties": {}
+        },
+        "57558f9e-e949-473e-97fa-3f6d641fafcb": {
+            "type": "TASK",
+            "value": "using ui agent u have to create an excel sheet containing the data of oil princing in india and for data you have to copy from the web",
+            "properties": {}
+        },
+        "9e74d80b-2929-400e-905d-72b12e2e5086": {
+            "type": "TASK",
+            "value": "using ui agent Locate the txt file in my pc in desktop named Oil_Prices_Rs.txt then open it and get the oil prices and after that create a excel table with date and corresponding oil price in dollars and in rupees in different column. Do the dollar to rupee conversion in excel only",
+            "properties": {}
+        },
+        "836f64fb-7eee-48fe-a8a1-242d58945529": {
+            "type": "TASK",
+            "value": "Acknowledged. Proceeding with UI automation.",
+            "properties": {}
+        },
+        "a1d3c4ef-5c52-4333-a1dc-f99539152dcc": {
+            "type": "TASK",
+            "value": "now using ui agent Locate the txt file in my pc in desktop named Oil_Prices_Rs.txt then open it and get the oil prices and after that create a excel table with date and corresponding oil price in dollars and in rupees in different column. Do the dollar to rupee conversion in excel only",
+            "properties": {}
+        },
+        "c967460b-c87e-4c08-b3f0-396d5174d4a1": {
+            "type": "TASK",
+            "value": "now using ui agent Locate the txt file in my pc in desktop named Oil_Prices_Rs.txt then open it and get the oil prices and after that create a excel table with date and corresponding oil price in dollars and in rupees in different column. use ui agent for this",
+            "properties": {}
+        },
+        "39228594-0e79-4340-9dc9-6f5f031041d3": {
+            "type": "TASK",
+            "value": "procced now",
+            "properties": {}
+        },
+        "72e934e0-f1c2-4b41-b1a9-e5d46ccd6c43": {
+            "type": "TASK",
+            "value": "using ui agent open github  signing with google and clone the openclaw repo",
+            "properties": {}
+        },
+        "e157fa61-4ea8-423f-add1-59edd5ddfdca": {
+            "type": "TASK",
+            "value": "stop the task",
+            "properties": {}
+        },
+        "13846a32-2ec7-43a9-b794-98c1a5bcc2c6": {
+            "type": "TASK",
+            "value": "general",
+            "properties": {}
+        }
+    },
+    "edges": [
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "0e9e90c9-0352-46f8-94bc-fa0430f2848b",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "0e9e90c9-0352-46f8-94bc-fa0430f2848b",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "dst": "3e5ef9a4-1e32-479e-b034-4d1a99ed2ed3",
+            "rel": "RESULTS_IN"
+        },
+        {
+            "src": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "dst": "8de77b30-8284-41f5-bb64-7d3a543996e8",
+            "rel": "RESULTS_IN"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "09ee57e6-ab7f-4121-ac2c-e407ee9715de",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "09ee57e6-ab7f-4121-ac2c-e407ee9715de",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "f6ef1abd-9d10-41d2-9343-3e59aed8dcdf",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "f6ef1abd-9d10-41d2-9343-3e59aed8dcdf",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "c1d50f9d-dba5-401b-ab71-94e4cf8b386b",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "c1d50f9d-dba5-401b-ab71-94e4cf8b386b",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "630a5e08-6b99-48fd-821f-5350d63f6fce",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "630a5e08-6b99-48fd-821f-5350d63f6fce",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "38516cc4-8af6-4249-b84f-51597013e325",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "38516cc4-8af6-4249-b84f-51597013e325",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "c0e1c90a-4bd4-499e-9c31-69e5b44f037b",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "c0e1c90a-4bd4-499e-9c31-69e5b44f037b",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "d96b28e5-fe1b-4bc1-b8aa-48ee0109f8cd",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "d96b28e5-fe1b-4bc1-b8aa-48ee0109f8cd",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "9048dc8e-866b-4328-88c3-129e65d91922",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "9048dc8e-866b-4328-88c3-129e65d91922",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "635c09b8-8463-4c11-b1f9-8276660ad40d",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "635c09b8-8463-4c11-b1f9-8276660ad40d",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "3fbcb9fb-34bb-4042-9c97-8d8429c49bcb",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "3fbcb9fb-34bb-4042-9c97-8d8429c49bcb",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "0c4085a9-52a2-43a7-8fe2-c201ba5753d5",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "0c4085a9-52a2-43a7-8fe2-c201ba5753d5",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "fb1914fc-f9bc-48f5-80f5-5f4c16ffba29",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "fb1914fc-f9bc-48f5-80f5-5f4c16ffba29",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "cef18105-c069-4dbf-987d-546df7ca7219",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "cef18105-c069-4dbf-987d-546df7ca7219",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "5e4ffe96-887a-4869-83dd-9b17f64ee9aa",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "5e4ffe96-887a-4869-83dd-9b17f64ee9aa",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "7812692d-5d16-4864-91d4-1c5da0c3955b",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "7812692d-5d16-4864-91d4-1c5da0c3955b",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "a710c15a-b9f7-439d-8f6b-325fc77b86d2",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "a710c15a-b9f7-439d-8f6b-325fc77b86d2",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "e0dddb55-b70e-4e38-896c-8c0c38ae4e1b",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "e0dddb55-b70e-4e38-896c-8c0c38ae4e1b",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "9257f9ae-6c1b-4bc3-a5de-926f2ffdbb99",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "9257f9ae-6c1b-4bc3-a5de-926f2ffdbb99",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "14cc3b48-936c-4c37-b9e1-14071bd934e0",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "14cc3b48-936c-4c37-b9e1-14071bd934e0",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "5e187e36-eafc-4389-8eb2-54acf8106a2a",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "5e187e36-eafc-4389-8eb2-54acf8106a2a",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "5ed14e30-d8f5-4860-82d6-e08cec9e46ea",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "5ed14e30-d8f5-4860-82d6-e08cec9e46ea",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "9b0a853d-2ec6-44db-8078-ad8f35a75f26",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "9b0a853d-2ec6-44db-8078-ad8f35a75f26",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "37ba319d-3221-4e07-9992-ecfd82ed49f1",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "37ba319d-3221-4e07-9992-ecfd82ed49f1",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "989f64de-2255-4bb9-8804-21c6f2250c06",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "989f64de-2255-4bb9-8804-21c6f2250c06",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "d8b63d35-c142-4778-b185-84e70ad9188c",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "d8b63d35-c142-4778-b185-84e70ad9188c",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "c9c6876e-f48f-4104-8a5e-75dffd074db6",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "c9c6876e-f48f-4104-8a5e-75dffd074db6",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "4e4c52c7-0eaa-4ecb-b265-6006b44593ba",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "4e4c52c7-0eaa-4ecb-b265-6006b44593ba",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "dfce4440-a7dc-4b87-9cbb-8f866ff1d46d",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "dfce4440-a7dc-4b87-9cbb-8f866ff1d46d",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "ab2a32d8-9f0a-4fe7-b450-ae9c9688a2dd",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "ab2a32d8-9f0a-4fe7-b450-ae9c9688a2dd",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "e28c8002-82b4-46a7-ab35-213b580afebc",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "e28c8002-82b4-46a7-ab35-213b580afebc",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "c22b6e92-001c-4226-bca0-233a6c76c9a9",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "c22b6e92-001c-4226-bca0-233a6c76c9a9",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "d592cc3a-33e9-4054-acc3-ff55f91e3d30",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "d592cc3a-33e9-4054-acc3-ff55f91e3d30",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "572e8422-7083-46a9-b74f-89a9409f5099",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "572e8422-7083-46a9-b74f-89a9409f5099",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "fdf835b6-fc55-4234-a8f3-f61b732c5e36",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "fdf835b6-fc55-4234-a8f3-f61b732c5e36",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "b7338dc1-1377-449c-bdb4-2cc374f0380c",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "b7338dc1-1377-449c-bdb4-2cc374f0380c",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "a2e228bf-deca-40f2-8b31-cfa8beff01a3",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "a2e228bf-deca-40f2-8b31-cfa8beff01a3",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "390c3462-3ce2-4c60-aa35-68fa21bb37e4",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "390c3462-3ce2-4c60-aa35-68fa21bb37e4",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "5165fc11-1710-43fa-9230-b1b9145e0317",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "5165fc11-1710-43fa-9230-b1b9145e0317",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "100d9319-48f7-40e7-be17-64a12172fef4",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "100d9319-48f7-40e7-be17-64a12172fef4",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "70843f86-a3c5-47ff-b5ce-788d5b5be3a0",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "70843f86-a3c5-47ff-b5ce-788d5b5be3a0",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "b9d4764d-9299-405f-a45e-a16435cef0fb",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "b9d4764d-9299-405f-a45e-a16435cef0fb",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "57558f9e-e949-473e-97fa-3f6d641fafcb",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "57558f9e-e949-473e-97fa-3f6d641fafcb",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "9e74d80b-2929-400e-905d-72b12e2e5086",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "9e74d80b-2929-400e-905d-72b12e2e5086",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "836f64fb-7eee-48fe-a8a1-242d58945529",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "836f64fb-7eee-48fe-a8a1-242d58945529",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "a1d3c4ef-5c52-4333-a1dc-f99539152dcc",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "a1d3c4ef-5c52-4333-a1dc-f99539152dcc",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "c967460b-c87e-4c08-b3f0-396d5174d4a1",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "c967460b-c87e-4c08-b3f0-396d5174d4a1",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "39228594-0e79-4340-9dc9-6f5f031041d3",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "39228594-0e79-4340-9dc9-6f5f031041d3",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "72e934e0-f1c2-4b41-b1a9-e5d46ccd6c43",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "72e934e0-f1c2-4b41-b1a9-e5d46ccd6c43",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "e157fa61-4ea8-423f-add1-59edd5ddfdca",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "e157fa61-4ea8-423f-add1-59edd5ddfdca",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        },
+        {
+            "src": "17444554-add9-4a6e-b662-21c7762186ae",
+            "dst": "13846a32-2ec7-43a9-b794-98c1a5bcc2c6",
+            "rel": "HAS_TASK"
+        },
+        {
+            "src": "13846a32-2ec7-43a9-b794-98c1a5bcc2c6",
+            "dst": "10a3e963-29d2-45cd-9228-b52afc170495",
+            "rel": "EMPLOYS"
+        }
+    ]
+}

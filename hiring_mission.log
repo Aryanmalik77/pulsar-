@@ -1,0 +1,123 @@
+2026-04-05 01:52:40,625 [PULSAR] ============================================================
+2026-04-05 01:52:40,626 [PULSAR]    PULSAR MISSION: AI/ML TALENT SOURCING
+2026-04-05 01:52:40,627 [PULSAR] ============================================================
+2026-04-05 01:52:40,627 [PULSAR] 
+2026-04-05 01:52:40,627 [PULSAR] --- PHASE 0: SECURE VAULT INITIALIZATION ---
+2026-04-05 01:52:49,731 [PULSAR] Vault loaded LINKEDIN_USER: aryan***
+2026-04-05 01:52:49,732 [PULSAR] Vault loaded LINKEDIN_PASS: *********
+2026-04-05 01:52:49,733 [PULSAR] 
+2026-04-05 01:52:49,733 [PULSAR] --- PHASE 1: VISUAL EXTRACTION (LinkedIn UI Agent) ---
+2026-04-05 01:52:49,735 [PULSAR] Target Role: AI/ML Engineer
+2026-04-05 01:53:36,004 [PULSAR] Visual Extraction Result: 5 candidates found
+2026-04-05 01:53:36,004 [PULSAR]   [1] Sarthak Pande Jain | Sarthak Pande Jain 
+ • 2nd
+
+AI/ML Engineer | Generative AI |
+2026-04-05 01:53:36,004 [PULSAR]   [2] Akshat Suri | Akshat Suri 
+ • 2nd
+
+AI/ML Engineer | Generative AI | LLMs, 
+2026-04-05 01:53:36,005 [PULSAR]   [3] Manish Singh | Manish Singh 
+ • 2nd
+
+AI/ML Engineer - Generative AI 🤖👾
+
+Ben
+2026-04-05 01:53:36,005 [PULSAR]   [4] Priyanshi Nagar • 2nd | Priyanshi Nagar • 2nd
+
+AI/ML Engineer | Generative AI, LLMs,
+2026-04-05 01:53:36,006 [PULSAR]   [5] Deepak J. | Deepak J. 
+ • 2nd
+
+AI/ML Engineer || Generative AI, NLP & Vi
+2026-04-05 01:53:36,008 [PULSAR] Fresh candidates saved to linkedin_candidates.json
+2026-04-05 01:53:36,008 [PULSAR] 
+2026-04-05 01:53:36,009 [PULSAR] --- PHASE 2: COGNITIVE 'IDEA SPECTRUM' EVALUATION ---
+2026-04-05 01:53:36,009 [PULSAR]   Candidate #1: Sarthak Pande Jain
+2026-04-05 01:53:36,011 [PULSAR]     Headline: Sarthak Pande Jain 
+ • 2nd
+
+AI/ML Engineer | Generative AI | Data Science | Machine Learning | NLP | RAG | Python | LangChain | Azure | Agentic AI
+
+Maharashtra, India
+
+Follow
+2026-04-05 01:53:36,012 [PULSAR]     Matched Keywords: ['rag', 'nlp', 'langchain', 'ml', 'ai', 'python']
+2026-04-05 01:53:36,012 [PULSAR]     Depth Score: 47/100
+2026-04-05 01:53:36,017 [PULSAR]     Fitness Confidence: 58%
+2026-04-05 01:53:36,017 [PULSAR] 
+2026-04-05 01:53:36,021 [PULSAR]   Candidate #2: Akshat Suri
+2026-04-05 01:53:36,022 [PULSAR]     Headline: Akshat Suri 
+ • 2nd
+
+AI/ML Engineer | Generative AI | LLMs, RAG, Agentic AI | Automation | NLP | MLOps
+
+Noida, Uttar Pradesh, India
+
+Connect
+2026-04-05 01:53:36,024 [PULSAR]     Matched Keywords: ['llm', 'rag', 'nlp', 'ml', 'ai']
+2026-04-05 01:53:36,028 [PULSAR]     Depth Score: 48/100
+2026-04-05 01:53:36,035 [PULSAR]     Fitness Confidence: 59%
+2026-04-05 01:53:36,035 [PULSAR] 
+2026-04-05 01:53:36,037 [PULSAR]   Candidate #3: Manish Singh
+2026-04-05 01:53:36,039 [PULSAR]     Headline: Manish Singh 
+ • 2nd
+
+AI/ML Engineer - Generative AI 🤖👾
+
+Bengaluru, Karnataka, India
+
+Connect
+2026-04-05 01:53:36,041 [PULSAR]     Matched Keywords: ['ml', 'ai']
+2026-04-05 01:53:36,042 [PULSAR]     Depth Score: 8/100
+2026-04-05 01:53:36,042 [PULSAR]     Fitness Confidence: 31%
+2026-04-05 01:53:36,043 [PULSAR] 
+2026-04-05 01:53:36,044 [PULSAR]   Candidate #4: Priyanshi Nagar • 2nd
+2026-04-05 01:53:36,044 [PULSAR]     Headline: Priyanshi Nagar • 2nd
+
+AI/ML Engineer | Generative AI, LLMs, RAG, NLP, Deep Learning, Agentic AI
+
+Ahmedabad, Gujarat, India
+
+Connect
+2026-04-05 01:53:36,046 [PULSAR]     Matched Keywords: ['llm', 'rag', 'nlp', 'ml', 'ai']
+2026-04-05 01:53:36,052 [PULSAR]     Depth Score: 48/100
+2026-04-05 01:53:36,053 [PULSAR]     Fitness Confidence: 59%
+2026-04-05 01:53:36,054 [PULSAR] 
+2026-04-05 01:53:36,055 [PULSAR]   Candidate #5: Deepak J.
+2026-04-05 01:53:36,055 [PULSAR]     Headline: Deepak J. 
+ • 2nd
+
+AI/ML Engineer || Generative AI, NLP & Vision AI || Python, Transformers
+
+Jaipur, Rajasthan, India
+
+Connect
+2026-04-05 01:53:36,056 [PULSAR]     Matched Keywords: ['transformer', 'nlp', 'vision', 'ml', 'ai', 'python']
+2026-04-05 01:53:36,057 [PULSAR]     Depth Score: 47/100
+2026-04-05 01:53:36,057 [PULSAR]     Fitness Confidence: 58%
+2026-04-05 01:53:36,058 [PULSAR] 
+2026-04-05 01:53:36,060 [PULSAR] 
+2026-04-05 01:53:36,062 [PULSAR] --- PHASE 3: MISSION DEBRIEF ---
+2026-04-05 01:53:36,064 [PULSAR] Role: AI/ML Engineer
+2026-04-05 01:53:36,064 [PULSAR] Candidates Evaluated: 5
+2026-04-05 01:53:36,067 [PULSAR] 
+2026-04-05 01:53:36,067 [PULSAR] RANKED RESULTS:
+2026-04-05 01:53:36,071 [PULSAR]   #1 Akshat Suri               | Depth:    48/100 | Confidence: 59%
+2026-04-05 01:53:36,072 [PULSAR]   #2 Priyanshi Nagar • 2nd     | Depth:    48/100 | Confidence: 59%
+2026-04-05 01:53:36,073 [PULSAR]   #3 Sarthak Pande Jain        | Depth:    47/100 | Confidence: 58%
+2026-04-05 01:53:36,075 [PULSAR]   #4 Deepak J.                 | Depth:    47/100 | Confidence: 58%
+2026-04-05 01:53:36,076 [PULSAR]   #5 Manish Singh              | Depth:     8/100 | Confidence: 31%
+2026-04-05 01:53:36,077 [PULSAR] 
+2026-04-05 01:53:36,079 [PULSAR] TOP RECOMMENDATION: Akshat Suri
+2026-04-05 01:53:36,085 [PULSAR]   -> Akshat Suri 
+ • 2nd
+
+AI/ML Engineer | Generative AI | LLMs, RAG, Agentic AI | Automation | NLP | MLOps
+
+Noida, Uttar Pradesh, India
+
+Connect
+2026-04-05 01:53:36,092 [PULSAR] 
+2026-04-05 01:53:36,092 [PULSAR] MISSION SUCCESS. Results -> hiring_output.json | Logs -> hiring_mission.log
+2026-04-05 01:53:36,093 [PULSAR] ============================================================
